@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio | Nama Kamu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Video Background Opsional (Taruh file tema.mp4 di folder assets/ jika ingin pakai) -->
+    <div class="bg-wrapper">
+        <video autoplay muted loop playsinline class="bg-video">
+            <source src="assets/tema.mp4" type="video/mp4">
+        </video>
+        <div class="bg-overlay"></div>
+    </div>
+
+    <!-- Navigasi -->
+    <nav class="navbar">
+        <div class="logo">Portofolio<span>.</span></div>
+        <button class="menu-toggle" id="menuToggle" aria-label="Buka Menu">&#9776;</button>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#tentang">Tentang</a></li>
+            <li><a href="#keahlian">Keahlian</a></li>
+            <li><a href="#proyek">Proyek</a></li>
+            <li><a href="#kontak">Kontak</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="glass-panel hero-box">
+            <span class="badge">Tersedia untuk Kolaborasi & Proyek</span>
+            <h1>Halo, saya <span class="highlight">Nama Kamu</span></h1>
+            <p class="subtitle">Web Developer & Mahasiswa Teknik Informatika. Membangun antarmuka web yang bersih, cepat, dan fungsional.</p>
+            <div class="hero-actions">
+                <a href="#proyek" class="btn primary">Lihat Proyek</a>
+                <a href="assets/CV.pdf" class="btn secondary" target="_blank">Unduh CV</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Tentang Saya -->
+    <section id="tentang" class="section">
+        <div class="glass-panel">
+            <h2>Tentang Saya</h2>
+            <p>Saya memiliki ketertarikan kuat pada pengembangan perangkat lunak berbasis web, pengolahan data, serta perancangan sistem informasi yang efisien. Terbiasa mengerjakan proyek dari perancangan antarmuka hingga integrasi basis data.</p>
+        </div>
+    </section>
+
+    <!-- Keahlian -->
+    <section id="keahlian" class="section">
+        <h2 class="section-title">Teknologi & Keahlian</h2>
+        <div class="skills-grid">
+            <div class="glass-card skill-item">
+                <h3>Frontend</h3>
+                <p>HTML5, CSS3, JavaScript (DOM), Desain Responsif</p>
+            </div>
+            <div class="glass-card skill-item">
+                <h3>Backend & Database</h3>
+                <p>PHP, MySQL, Firebase, Supabase</p>
+            </div>
+            <div class="glass-card skill-item">
+                <h3>Pemrograman & Data</h3>
+                <p>Python (Pandas, NumPy), Struktur Data & Algoritma</p>
+            </div>
+            <div class="glass-card skill-item">
+                <h3>Tools</h3>
+                <p>VS Code, Git, GitHub Pages, Figma</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Proyek -->
+    <section id="proyek" class="section">
+        <div class="section-header">
+            <h2 class="section-title">Proyek Pilihan</h2>
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">Semua</button>
+                <button class="filter-btn" data-filter="web">Web App</button>
+                <button class="filter-btn" data-filter="data">Data & Python</button>
+            </div>
+        </div>
+
+        <div class="project-grid" id="projectGrid">
+            <article class="glass-card project-card" data-category="web">
+                <div class="project-tag">Web App</div>
+                <h3>Portal Manajemen Tugas Kuliah</h3>
+                <p>Sistem informasi berbasis web untuk mengelola jadwal, status tugas, dan materi perkuliahan dengan panel admin.</p>
+                <div class="tech-stack">
+                    <span>PHP</span><span>MySQL</span><span>JavaScript</span>
+                </div>
+                <div class="project-links">
+                    <a href="https://github.com/username/repo-1" target="_blank">Source Code &rarr;</a>
+                </div>
+            </article>
+
+            <article class="glass-card project-card" data-category="web">
+                <div class="project-tag">Web App</div>
+                <h3>Database Profil Tim Esports</h3>
+                <p>Platform informasi interaktif yang menampilkan daftar roster, riwayat turnamen, dan galeri tim berbasis cloud database.</p>
+                <div class="tech-stack">
+                    <span>HTML/CSS</span><span>JavaScript</span><span>Supabase</span>
+                </div>
+                <div class="project-links">
+                    <a href="https://github.com/username/repo-2" target="_blank">Live Demo &rarr;</a>
+                </div>
+            </article>
+
+            <article class="glass-card project-card" data-category="data">
+                <div class="project-tag">Data & Python</div>
+                <h3>Ekstraktor & Analisis Nilai PDF</h3>
+                <p>Aplikasi modular Python untuk mengekstrak tabel nilai dari dokumen PDF ke format CSV dan menganalisis distribusi nilai.</p>
+                <div class="tech-stack">
+                    <span>Python</span><span>Pandas</span><span>NumPy</span>
+                </div>
+                <div class="project-links">
+                    <a href="https://github.com/username/repo-3" target="_blank">Source Code &rarr;</a>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- Kontak -->
+    <footer id="kontak" class="footer">
+        <div class="glass-panel footer-box">
+            <h2>Mari Terhubung</h2>
+            <p>Tertarik berdiskusi tentang proyek atau kolaborasi? Hubungi saya melalui tautan di bawah ini.</p>
+            <div class="contact-links">
+                <a href="mailto:emailkamu@contoh.com" class="btn primary">Kirim Email</a>
+                <a href="https://github.com/username" target="_blank" class="btn secondary">GitHub</a>
+                <a href="https://wa.me/6281234567890" target="_blank" class="btn secondary">WhatsApp</a>
+            </div>
+            <p class="copyright">&copy; 2026 Nama Kamu. Dibangun dengan HTML, CSS & JS.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
