@@ -23,6 +23,7 @@
             <li><a href="#tentang">Tentang</a></li>
             <li><a href="#keahlian">Keahlian</a></li>
             <li><a href="#proyek">Proyek</a></li>
+            <li><a href="#galeri">Galeri</a></li>
             <li><a href="#kontak">Kontak</a></li>
         </ul>
     </nav>
@@ -120,6 +121,71 @@
             </article>
         </div>
     </section>
+
+    <!-- Galeri Sertifikat & Dokumentasi (BARU) -->
+    <section id="galeri" class="section">
+        <div class="section-header">
+            <h2 class="section-title">Sertifikat & Dokumentasi</h2>
+            <div class="filter-buttons">
+                <button class="galeri-filter-btn active" data-galeri="all">Semua</button>
+                <button class="galeri-filter-btn" data-galeri="sertifikat">Sertifikat</button>
+                <button class="galeri-filter-btn" data-galeri="dokumentasi">Dokumentasi</button>
+            </div>
+        </div>
+
+        <div class="gallery-grid">
+            <div class="glass-card gallery-item" data-galeri-cat="sertifikat">
+                <div class="gallery-img-box">
+                    <img src="assets/galeri/sertifikat-1.jpg" alt="Sertifikat Web Development" onerror="this.src='https://placehold.co/600x400/1e293b/38bdf8?text=Sertifikat+1'">
+                    <div class="gallery-overlay">
+                        <span>Klik untuk Perbesar</span>
+                    </div>
+                </div>
+                <div class="gallery-info">
+                    <span class="gallery-badge">Sertifikat</span>
+                    <h3>Pelatihan Dasar Pemrograman Web</h3>
+                    <p>Dicoding / Kampus &bull; 2025</p>
+                </div>
+            </div>
+
+            <div class="glass-card gallery-item" data-galeri-cat="dokumentasi">
+                <div class="gallery-img-box">
+                    <img src="assets/galeri/dokumentasi-1.jpg" alt="Dokumentasi Presentasi Proyek" onerror="this.src='https://placehold.co/600x400/1e293b/38bdf8?text=Dokumentasi+Proyek'">
+                    <div class="gallery-overlay">
+                        <span>Klik untuk Perbesar</span>
+                    </div>
+                </div>
+                <div class="gallery-info">
+                    <span class="gallery-badge">Dokumentasi</span>
+                    <h3>Demo Sistem Informasi & UI/UX</h3>
+                    <p>Presentasi Proyek Kelompok &bull; 2026</p>
+                </div>
+            </div>
+
+            <div class="glass-card gallery-item" data-galeri-cat="sertifikat">
+                <div class="gallery-img-box">
+                    <img src="assets/galeri/sertifikat-2.jpg" alt="Sertifikat Cyber Security" onerror="this.src='https://placehold.co/600x400/1e293b/38bdf8?text=Sertifikat+2'">
+                    <div class="gallery-overlay">
+                        <span>Klik untuk Perbesar</span>
+                    </div>
+                </div>
+                <div class="gallery-info">
+                    <span class="gallery-badge">Sertifikat</span>
+                    <h3>Workshop Keamanan Siber & Jaringan</h3>
+                    <p>Seminar Teknologi &bull; 2026</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal untuk Preview Gambar -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="lightboxClose" aria-label="Tutup">&times;</button>
+        <div class="lightbox-content">
+            <img src="" alt="Preview" id="lightboxImg">
+            <p id="lightboxCaption"></p>
+        </div>
+    </div>
 
     <!-- Kontak -->
     <footer id="kontak" class="footer">
