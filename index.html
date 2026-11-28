@@ -7,12 +7,12 @@
     <style>
         :root {
             --bg-dark: #090d16;
-            --glass-bg: rgba(255, 255, 255, 0.05);
-            --glass-border: rgba(255, 255, 255, 0.12);
+            --glass-bg: rgba(15, 23, 42, 0.45);
+            --glass-border: rgba(255, 255, 255, 0.08);
             --accent: #38bdf8;
             --accent-hover: #0284c7;
             --text-main: #f8fafc;
-            --text-muted: #94a3b8;
+            --text-muted: #cbd5e1;
         }
 
         * {
@@ -30,32 +30,31 @@
             overflow-x: hidden;
         }
 
-        /* Background Video & Overlay */
+        /* Latar Belakang Gambar (sejajar dengan index.html) */
         .bg-wrapper {
             position: fixed;
             inset: 0;
             z-index: -1;
-            background: radial-gradient(circle at top right, #1e293b, #090d16 70%);
+            background: url('background.jpg') no-repeat center center / cover, 
+                        radial-gradient(circle at top right, #1e293b, #090d16 70%);
         }
 
-        .bg-video {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            opacity: 0.35;
-        }
-
+        /* Overlay Gelap agar Teks Tetap Terlihat Jelas */
         .bg-overlay {
             position: absolute;
             inset: 0;
-            background: linear-gradient(to bottom, rgba(9, 13, 22, 0.6), rgba(9, 13, 22, 0.92));
+            background: linear-gradient(
+                to bottom, 
+                rgba(9, 13, 22, 0.65), 
+                rgba(9, 13, 22, 0.85)
+            );
         }
 
         /* Glassmorphism Components */
         .glass-panel, .glass-card {
             background: var(--glass-bg);
-            backdrop-filter: blur(12px);
-            -webkit-backdrop-filter: blur(12px);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
             border: 1px solid var(--glass-border);
             border-radius: 16px;
         }
@@ -80,7 +79,7 @@
             justify-content: space-between;
             align-items: center;
             padding: 1.1rem 8%;
-            background: rgba(9, 13, 22, 0.75);
+            background: rgba(9, 13, 22, 0.7);
             backdrop-filter: blur(12px);
             border-bottom: 1px solid var(--glass-border);
             position: sticky;
@@ -134,6 +133,7 @@
 
         .hero-box {
             max-width: 780px;
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
         }
 
         .badge {
@@ -509,11 +509,8 @@
     </style>
 </head>
 <body>
-    <!-- Video Background Opsional (Taruh file tema.mp4 di folder assets/ jika ingin pakai) -->
+    <!-- Background Wrapper -->
     <div class="bg-wrapper">
-        <video autoplay muted loop playsinline class="bg-video">
-            <source src="assets/tema.mp4" type="video/mp4">
-        </video>
         <div class="bg-overlay"></div>
     </div>
 
@@ -704,7 +701,7 @@
     </footer>
 
     <script>
-        // Toggle menu navigasi di layar HP
+        // Toggle menu navigasi di HP
         const menuToggle = document.getElementById('menuToggle');
         const navLinks = document.getElementById('navLinks');
 
@@ -739,7 +736,7 @@
             });
         });
 
-        // Filter kategori galeri (Sertifikat & Dokumentasi)
+        // Filter kategori galeri
         const galeriBtns = document.querySelectorAll('.galeri-filter-btn');
         const galleryItems = document.querySelectorAll('.gallery-item');
 
@@ -760,7 +757,7 @@
             });
         });
 
-        // Lightbox Preview untuk Gambar Galeri
+        // Lightbox Preview untuk Gambar
         const lightbox = document.getElementById('lightbox');
         const lightboxImg = document.getElementById('lightboxImg');
         const lightboxCaption = document.getElementById('lightboxCaption');
