@@ -221,7 +221,7 @@ body {
     font-size: 1.1rem;
 }
 
-/* Projects */
+/* Projects & Filter Buttons */
 .section-header {
     display: flex;
     justify-content: space-between;
@@ -237,10 +237,11 @@ body {
 
 .filter-buttons {
     display: flex;
+    flex-wrap: wrap;
     gap: 0.5rem;
 }
 
-.filter-btn {
+.filter-btn, .galeri-filter-btn {
     background: var(--glass-bg);
     border: 1px solid var(--glass-border);
     color: var(--text-muted);
@@ -251,7 +252,8 @@ body {
     transition: 0.2s;
 }
 
-.filter-btn.active, .filter-btn:hover {
+.filter-btn.active, .filter-btn:hover,
+.galeri-filter-btn.active, .galeri-filter-btn:hover {
     background: var(--accent);
     color: #090d16;
     border-color: var(--accent);
@@ -306,6 +308,140 @@ body {
 
 .project-links a:hover {
     text-decoration: underline;
+}
+
+/* Galeri Sertifikat & Dokumentasi */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+}
+
+.gallery-item {
+    padding: 1rem;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+}
+
+.gallery-img-box {
+    position: relative;
+    width: 100%;
+    height: 195px;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 1rem;
+    background: rgba(0, 0, 0, 0.3);
+}
+
+.gallery-img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.35s ease;
+}
+
+.gallery-item:hover .gallery-img-box img {
+    transform: scale(1.06);
+}
+
+.gallery-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(9, 13, 22, 0.65);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity 0.25s ease;
+}
+
+.gallery-overlay span {
+    background: var(--accent);
+    color: #090d16;
+    padding: 0.4rem 0.9rem;
+    border-radius: 20px;
+    font-size: 0.82rem;
+    font-weight: 600;
+}
+
+.gallery-item:hover .gallery-overlay {
+    opacity: 1;
+}
+
+.gallery-badge {
+    display: inline-block;
+    font-size: 0.75rem;
+    color: var(--accent);
+    text-transform: uppercase;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    margin-bottom: 0.35rem;
+}
+
+.gallery-info h3 {
+    font-size: 1.05rem;
+    margin-bottom: 0.3rem;
+}
+
+.gallery-info p {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+
+/* Lightbox Modal */
+.lightbox {
+    position: fixed;
+    inset: 0;
+    background: rgba(5, 8, 15, 0.9);
+    backdrop-filter: blur(8px);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 999;
+    padding: 1.5rem;
+}
+
+.lightbox.active {
+    display: flex;
+}
+
+.lightbox-content {
+    max-width: 850px;
+    width: 100%;
+    text-align: center;
+}
+
+.lightbox-content img {
+    max-width: 100%;
+    max-height: 78vh;
+    border-radius: 12px;
+    border: 1px solid var(--glass-border);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+}
+
+.lightbox-content p {
+    margin-top: 1rem;
+    color: var(--text-main);
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+.lightbox-close {
+    position: absolute;
+    top: 1.5rem;
+    right: 2rem;
+    background: none;
+    border: none;
+    color: var(--text-main);
+    font-size: 2.5rem;
+    cursor: pointer;
+    line-height: 1;
+    transition: color 0.2s;
+}
+
+.lightbox-close:hover {
+    color: var(--accent);
 }
 
 /* Footer */
